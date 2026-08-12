@@ -1,0 +1,14 @@
+2026-08-05 09:12:41 INFO  Server started on port 8080
+2026-08-05 09:12:42 INFO  Loading configuration from /etc/app/config.yaml
+2026-08-05 09:13:55 WARN  Disk usage on /var has reached 82 percent
+2026-08-05 09:14:02 ERROR Database connection refused on port 5432
+2026-08-05 09:14:03 ERROR Retry 1 of 3 failed with a timeout after 30 seconds
+2026-08-05 09:14:35 WARN  Connection pool is running low, 2 slots remaining
+2026-08-05 09:15:10 INFO  Health check endpoint responded in 12ms
+2026-08-05 09:16:01 ERROR Unauthorized access attempt from 10.0.4.19
+2026-08-05 09:16:44 FATAL Worker process terminated unexpectedly
+2026-08-05 09:16:45 INFO  Supervisor is restarting the worker process
+2026-08-05 09:17:20 WARN  Session cache miss rate above threshold
+2026-08-05 09:18:03 INFO  Worker process is back online
+2026-08-05 09:19:47 INFO  Scheduled backup job completed successfully
+2026-08-05 09:21:12 INFO  Server shutting down for maintenance

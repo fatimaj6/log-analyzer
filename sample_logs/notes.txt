@@ -1,0 +1,9 @@
+Maintenance notes for the week of 3 August 2026.
+
+Monday: routine patching, no issues observed.
+Tuesday: an ERROR was reported by the monitoring agent at 14:20, the on-call
+engineer traced it to a network timeout between the two data centres.
+Wednesday: a WARNING about certificate expiry was raised, the certificate is
+due for renewal on 12 September.
+Thursday: an unauthorized login attempt was blocked by the firewall.
+Friday: everything nominal, no action required.

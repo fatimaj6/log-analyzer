@@ -1,0 +1,11 @@
+2026-08-05 10:00:00 INFO  Application build 4.2.1 initialised
+2026-08-05 10:00:14 DEBUG Cache warm-up finished in 1.4 seconds
+2026-08-05 10:02:33 WARNING The endpoint /v1/users is deprecated, use /v2/users
+2026-08-05 10:04:19 ERROR Failed to parse the incoming JSON payload
+2026-08-05 10:04:20 INFO  Request rejected with status 400
+2026-08-05 10:07:51 CRITICAL Memory usage exceeded the configured limit of 2048MB
+2026-08-05 10:08:02 INFO  Garbage collection reclaimed 640MB
+2026-08-05 10:11:38 EXCEPTION NullPointerException raised in PaymentService.charge
+2026-08-05 10:12:04 WARN  Payment gateway responded slowly, timeout risk detected
+2026-08-05 10:15:22 INFO  Nightly report generated for 1284 records
+2026-08-05 10:18:09 INFO  Application idle, awaiting requests
